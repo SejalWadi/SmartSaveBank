@@ -288,7 +288,7 @@ Scalar API documentation is available at:
 
 ## 👩‍💻 Developer
 
-**Sejal Wadi**
+**Sejal Wadibhasme**
 
 B.Tech – Information Technology
 
