@@ -1,0 +1,27 @@
+[
+  {
+	"Name": "All 6 services + Gateway + Angular",
+	"Projects": [
+	  { "Path": "Auth.Api\\Auth.Api.csproj", "Action": "Start" },
+	  { "Path": "Accounts.Api\\Accounts.Api.csproj", "Action": "Start" },
+	  { "Path": "Transactions.Api\\Transactions.Api.csproj", "Action": "Start" },
+	  { "Path": "SavingsGoals.Api\\SavingsGoals.Api.csproj", "Action": "Start" },
+	  { "Path": "Loans.Api\\Loans.Api.csproj", "Action": "Start" },
+	  { "Path": "Notifications.Api\\Notifications.Api.csproj", "Action": "Start" },
+	  { "Path": "Gateway\\Gateway.csproj", "Action": "Start" },
+	  { "Path": "smartsave-ui\\smartsave-ui.esproj", "Action": "Start" }
+	]
+  },
+  {
+	"Name": "All 6 services + Gateway",
+	"Projects": [
+	  { "Path": "Auth.Api\\Auth.Api.csproj", "Action": "Start" },
+	  { "Path": "Accounts.Api\\Accounts.Api.csproj", "Action": "Start" },
+	  { "Path": "Transactions.Api\\Transactions.Api.csproj", "Action": "Start" },
+	  { "Path": "SavingsGoals.Api\\SavingsGoals.Api.csproj", "Action": "Start" },
+	  { "Path": "Loans.Api\\Loans.Api.csproj", "Action": "Start" },
+	  { "Path": "Notifications.Api\\Notifications.Api.csproj", "Action": "Start" },
+	  { "Path": "Gateway\\Gateway.csproj", "Action": "Start" }
+	]
+  }
+]
